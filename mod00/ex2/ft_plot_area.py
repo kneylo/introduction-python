@@ -6,7 +6,7 @@
 #    By: olyen <olyen@student.42.fr>                +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/10/19 23:55:37 by olyen             #+#    #+#              #
-#    Updated: 2026/10/20 18:12:54 by olyen            ###   ########.fr        #
+#    Updated: 2026/11/10 18:28:49 by olyen            ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -18,6 +18,8 @@ def ft_plot_area():
 	lenght: int = int(input("Enter length:"))
 	width = int(input("Enter width:"))
 	print("Plot area:", lenght * width)
+
+
 
 
 '''
