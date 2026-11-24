@@ -18,6 +18,7 @@ class Plant:
 
 
 def ft_plant_growth() -> None:
+    total: int = 0
     plant = Plant("Cactus", 80.00, 45)
     print("=== Garden Plant Growth ===")
     plant.show()
@@ -25,7 +26,9 @@ def ft_plant_growth() -> None:
         print(f"=== Day {day} ===")
         plant.grow()
         plant.age_growth()
+        total += 0.8
         plant.show()
+    print(f"Growth this week: {total}")
 
 
 if __name__ == "__main__":
