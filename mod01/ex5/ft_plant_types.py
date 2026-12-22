@@ -30,13 +30,28 @@ class Plant:
             self._age = age
 
     def show(self) -> None:
-        print(f"{self.name}: {round(self.height, 1)}cm, {self.age} days old")
+        print(f"{self.name}: {round(self.get_height(), 1)}cm, {self.get_age()} days old")
 
 
 class Flower(Plant):
     def __init__(self, name: str, height: float, age: int, color: str) -> None:
         super().__init__(name, height, age)
         self.color: str = color
+        self.has_bloomed: bool = False
 
     def bloom(self) -> None:
-        print(f"")
+        self.has_bloomed = True
+
+    def show(self) -> None:
+        super().show(self)
+        print(f"Color: {self.color}")
+        if not self.has_bloomed:
+            print(f"{self.name} has not bloomed yet")
+        else:
+            print(f"{self.name} is blooming beautifully!")
+
+
+class Tree(Plant):
+    def __init__(self, name: str, height: float, age: int, trunk_diameter: int) -> None:
+        super().__init__(name, height, age)
+        self.trunk_diameter: int = trunk_diameter
