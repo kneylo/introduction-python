@@ -7,18 +7,17 @@ class Plant:
         self.age = age
 
     def show(self) -> None:
-        #print the plant informations
         print(f"{self.name}: {round(self.height, 1)}cm, {self.age} days old")
-        #for height--> {self.height:.1f} is possible too
+
     def grow(self) -> None:
         self.height += 0.8
-    
+
     def age_more(self) -> None:
         self.age += 1
 
 
 def ft_plant_growth() -> None:
-    total: int = 0
+    total: float = 0
     plant = Plant("Cactus", 80.00, 45)
     print("=== Garden Plant Growth ===")
     plant.show()
