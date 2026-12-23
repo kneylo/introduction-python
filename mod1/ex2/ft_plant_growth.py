@@ -13,7 +13,7 @@ class Plant:
     def grow(self) -> None:
         self.height += 0.8
     
-    def age(self) -> None:
+    def age_more(self) -> None:
         self.age += 1
 
 
@@ -25,7 +25,7 @@ def ft_plant_growth() -> None:
     for day in range(1, 8):
         print(f"=== Day {day} ===")
         plant.grow()
-        plant.age()
+        plant.age_more()
         total += 0.8
         plant.show()
     print(f"Growth this week: {total}")

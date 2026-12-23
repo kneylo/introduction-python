@@ -9,8 +9,8 @@ class Plant:
     def grow(self) -> None:
         self.height += 0.8
     
-    def age(self) -> None:
-        self.age += 1
+    def age_more(self) -> None:
+        self.age_more += 1
 
     def show(self) -> None:
         print(f"{self.name}: {round(self.height, 1)}cm, {self.age} days old")
