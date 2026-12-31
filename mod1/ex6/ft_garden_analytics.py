@@ -48,7 +48,7 @@ class Plant:
     @staticmethod
     def is_old(age):
         return age > 365
- 
+
     @classmethod
     def create_anonymous(cls):
         return cls("Unknown plant", 0.0, 0)
@@ -61,21 +61,21 @@ class Plant:
 
         def increment_grow(self) -> None:
             self._grow_calls += 1
-        
+
         def increment_age(self) -> None:
             self._age_calls += 1
 
         def increment_show(self) -> None:
             self._show_calls += 1
-        
+
         def increment_shade(self) -> None:
             self._shade_calls += 1
 
         def display_stats(self) -> None:
             print(f"Stats: {self._grow_calls} grow, "
-                f"{self._age_calls} age, " 
-                f"{self._show_calls} show"
-            )
+                  f"{self._age_calls} age, "
+                  f"{self._show_calls} show"
+                  )
             if hasattr(self, "_shade_calls"):
                 print(f"{self._shade_calls} shade")
 
@@ -154,10 +154,10 @@ class Seed(Flower):
     ) -> None:
         super().__init__(name, height, age, color)
         self.nbr_seeds: int = 0
-    
+
     def bloom(self) -> None:
         if not self.has_bloomed:
-           self.nbr_seeds += 42
+            self.nbr_seeds += 42
         super().bloom()
 
     def show(self) -> None:
@@ -213,5 +213,6 @@ def ft_garden_analytics():
     unknown = Plant.create_anonymous()
     print("[statistics for Unknown plant]")
     display_any_stats(unknown)
+
 
 ft_garden_analytics()
