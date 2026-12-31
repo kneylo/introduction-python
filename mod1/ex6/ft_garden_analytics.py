@@ -46,8 +46,8 @@ class Plant:
         self._stats.increment_show()
 
     @staticmethod
-    def is_old(age):
-        return age > 365
+    def is_old(age: int) -> bool:
+        return (age > 365)
 
     @classmethod
     def create_anonymous(cls):
@@ -170,7 +170,7 @@ def display_any_stats(obj: Plant) -> None:
     obj._stats.display_stats()
 
 
-def ft_garden_analytics():
+def ft_garden_analytics() -> None:
     print("=== Garden statistics ===")
     print("=== Check year-old")
     print(f"Is 30 days more than a year? -> {Plant.is_old(30)}")
